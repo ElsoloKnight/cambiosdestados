@@ -10,8 +10,9 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.ViewModel
 import com.example.controles.databinding.ActivityMainBinding
+import androidx.lifecycle.SavedStateHandle
 
-class MainViewModel : ViewModel() {
+class MainViewModel(objeto : SavedStateHandle): ViewModel() {
      var contador: Int = 0
 
 }
